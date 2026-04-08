@@ -1,0 +1,7 @@
+crewai
+crewai_tools
+load_dotenv
+langchain-huggingface
+langchain-groq
+litellm
+langchain-nvidia-ai-endpoints
